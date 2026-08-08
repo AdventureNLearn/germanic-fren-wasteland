@@ -1,0 +1,27 @@
+# Dependencies / build
+node_modules/
+.vercel/
+.output/
+dist/
+.tanstack/
+*.log
+.DS_Store
+
+# Env / secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Local / agent working dirs
+assets/
+artifacts/
+screenshots/
+attachments/
+.grok/
+.project_id
+*.local
+
+# Editor
+.idea/
+.vscode/
+*.swp

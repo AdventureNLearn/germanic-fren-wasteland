@@ -1,0 +1,7 @@
+# Dev / non-runtime
+node_modules/
+*.md
+!README.md
+scripts/
+migrations/
+*.log
